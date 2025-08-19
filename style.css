@@ -1,0 +1,330 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  scroll-behavior: smooth;
+}
+
+nav .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  position: sticky;
+  top: 300px;
+  bottom: 100px;
+  padding: 10px;
+  border-bottom: 1px solid rgb(206, 205, 205);
+  background-color: #f3f3f3;
+}
+nav .container .wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+nav .container .wrapper .tgma {
+  transition: 0.3s ease-in-out;
+}
+nav .container .wrapper .tgma:hover {
+  box-shadow: 0px 4px 10px #88052c;
+  border-radius: 12px;
+}
+nav .container .wrapper .chap {
+  gap: 10px;
+  display: flex;
+  margin-left: 15px;
+}
+nav .container .wrapper .chap .rasmone {
+  width: 190px;
+  height: 32px;
+}
+nav .container .wrapper .chap button {
+  display: flex;
+  width: 256px;
+  height: 36px;
+  border-radius: 12px;
+  background-color: #FC004A;
+  border: none;
+  align-items: center;
+  justify-content: center;
+}
+nav .container .wrapper .chap button .rasmtwo {
+  margin-right: 12px;
+}
+nav .container .wrapper .chap button #text {
+  font-weight: 400;
+  font-size: 14.75px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  text-align: center;
+  vertical-align: middle;
+  color: white;
+}
+nav .container .wrapper ul {
+  display: flex;
+  gap: 25px;
+  margin-right: 15px;
+}
+nav .container .wrapper ul li {
+  list-style: none;
+}
+nav .container .wrapper ul li a {
+  text-decoration-line: none;
+  color: black;
+  font-weight: 400;
+  font-size: 15.13px;
+  line-height: 24px;
+  vertical-align: middle;
+  letter-spacing: 0%;
+}
+
+.boshi .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: #f8f8f8;
+}
+.boshi .container .wrapper {
+  display: flex;
+  justify-content: center;
+}
+.boshi .container .wrapper #burger {
+  margin-top: 70px;
+  width: 100%;
+  height: 340px;
+  padding-left: 15px;
+  padding-right: 15px;
+}
+
+.orta .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: #f8f8f8;
+}
+.orta .container .wrapper {
+  display: block;
+}
+.orta .container .wrapper #setlar {
+  padding-top: 70px;
+  margin-left: 40px;
+  font-weight: 400;
+  font-size: 32.48px;
+  line-height: 40px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.orta .container .wrapper .cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 90px;
+}
+.orta .container .wrapper .cards .card {
+  width: 235px;
+  height: 370px;
+  box-shadow: 0px 4px 6px -4px rgba(0, 0, 0, 0.1019607843);
+  transition: 0.3s ease-in-out;
+  border-radius: 12px;
+  background-color: white;
+}
+.orta .container .wrapper .cards .card.card:hover {
+  box-shadow: 0px 10px 15px 5px rgba(0, 0, 0, 0.1019607843);
+}
+.orta .container .wrapper .cards .card .quti {
+  border-radius: 12px;
+}
+.orta .container .wrapper .cards .card .tekst {
+  margin-top: 20px;
+  margin-left: 20px;
+}
+.orta .container .wrapper .cards .card .nomibir {
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 17.66px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+.orta .container .wrapper .cards .card .narxbir {
+  font-weight: 500;
+  font-style: Medium;
+  font-size: 18.28px;
+  line-height: 28px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: #FC004A;
+}
+.orta .container .wrapper .cards .card .button {
+  margin-left: 180px;
+  margin-top: 5px;
+  border-radius: 12px;
+  width: 40px;
+  height: 40px;
+  transition: 0.3s ease-in-out;
+}
+.orta .container .wrapper .cards .card .button:hover {
+  box-shadow: 0px 4px 6px #88052c;
+  border-radius: 12px;
+}
+
+footer .container {
+  max-width: 1220px;
+  margin: 0 auto;
+  background-color: #f8f8f8;
+  padding-top: 80px;
+  padding-bottom: 35px;
+}
+footer .container .wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 180px;
+  gap: 300px;
+}
+footer .container .wrapper #malumot {
+  font-weight: 400;
+  font-size: 15px;
+  line-height: 24px;
+  letter-spacing: 0%;
+  vertical-align: middle;
+}
+
+.background {
+  display: none;
+}
+
+@media screen and (max-width: 995px) and (min-width: 500px) {
+  .chap .rasmone {
+    display: none;
+  }
+  .orta {
+    margin-top: 180px;
+  }
+  .card {
+    width: 221px !important;
+    height: 331px !important;
+  }
+  .card .button {
+    margin-left: 160px !important;
+  }
+  .card .quti {
+    width: 183px;
+    height: 183px;
+  }
+  ul {
+    gap: 10px;
+  }
+  .boshi {
+    width: 100%;
+    height: 235px;
+  }
+  footer .wrapper {
+    gap: 200px !important;
+    margin-right: 0px !important;
+  }
+}
+@media screen and (max-width: 866px) and (min-width: 500px) {
+  footer .wrapper {
+    margin-left: 100px;
+  }
+}
+@media screen and (max-width: 866px) and (min-width: 500px) {
+  footer .wrapper {
+    gap: 90px !important;
+    margin-right: 100px !important;
+  }
+  #burger {
+    height: 240px !important;
+  }
+  ul {
+    gap: 15px !important;
+  }
+  h1 {
+    padding-top: 0 !important;
+  }
+}
+@media screen and (max-width: 633px) and (min-width: 200px) {
+  ul {
+    display: none !important;
+  }
+  footer .wrapper {
+    gap: 40px !important;
+  }
+  .background {
+    display: block;
+  }
+  #burger {
+    height: 200px !important;
+  }
+  .cards {
+    margin-top: 60px !important;
+  }
+}
+@media screen and (max-width: 995px) and (min-width: 200px) {
+  .chap .rasmone {
+    display: none !important;
+  }
+}
+@media screen and (max-width: 550px) and (min-width: 200px) {
+  p {
+    font-weight: 700 !important;
+    font-style: Bold !important;
+    font-size: 14.13px !important;
+    line-height: 24px !important;
+    letter-spacing: 0% !important;
+    vertical-align: middle !important;
+  }
+  .card {
+    width: 173px !important;
+    height: 313px !important;
+  }
+  .card .quti {
+    width: 173px !important;
+    height: 173px !important;
+  }
+  .card .button {
+    width: 32px !important;
+    height: 32px !important;
+    margin-left: 130px !important;
+  }
+  #burger {
+    height: 150px !important;
+  }
+  h1 {
+    padding-top: 20px !important;
+  }
+  .cards {
+    margin-top: 50px !important;
+  }
+  footer .wrapper {
+    margin-right: 100px !important;
+    gap: 0px !important;
+    flex-direction: column !important;
+    margin-left: 0px !important;
+  }
+}
+@media screen and (max-width: 360px) and (min-width: 200px) {
+  .card {
+    width: 90% !important;
+    height: 500px !important;
+  }
+  .card .quti {
+    width: 100% !important;
+    height: 273px !important;
+  }
+  .card p {
+    margin-top: 30px !important;
+    font-weight: 700 !important;
+    font-style: Bold !important;
+    font-size: 27.66px !important;
+    line-height: 28px !important;
+    letter-spacing: 0% !important;
+    vertical-align: middle !important;
+  }
+  .card .button {
+    width: 42px !important;
+    height: 42px !important;
+    margin-top: 40px !important;
+    margin-left: 260px !important;
+  }
+}/*# sourceMappingURL=style.css.map */
